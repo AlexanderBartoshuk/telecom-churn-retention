@@ -66,8 +66,8 @@ telco-churn-prediction/
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com
-   cd telco-churn-prediction
+   git clone https://github.com/AlexanderBartoshuk/telecom-churn-retention.git
+   cd telecom-churn-retention
    ```
 
 2. **Установите необходимые библиотеки:**
